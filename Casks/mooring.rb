@@ -1,6 +1,6 @@
 cask "mooring" do
-  version "1.5.0"
-  sha256 "8f42d14b2a48501b8303199a05e7c9b1e0a8a8cde851e6c5c30412db2ba90c77"
+  version "1.6.0"
+  sha256 "b2c83d3f76eaabb51d5adabefd1452bb26f4f9cb352ba3560c8ed03656f9ca23"
 
   url "https://dl.mooring.sh/Mooring-#{version}.dmg"
   name "Mooring"
